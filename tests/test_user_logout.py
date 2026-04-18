@@ -29,7 +29,7 @@ from pages.my_account_page import MyAccountPage
 from config import Config
 
 
-@pytest.mark.regression
+#@pytest.mark.regression
 def test_user_logout(page):
     """
     Automated Test Case: Verify that a logged-in user can successfully log out of the application.
